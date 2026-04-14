@@ -53,6 +53,12 @@ AudioSwiftProbe/
 
 This app should be run on real hardware, not the Simulator. The Simulator does not provide the real microphone and device audio behavior this probe is meant to inspect.
 
+## Testing
+
+- Package tests live in `AudioSwiftProbePackage/Tests/AudioSwiftProbeFeatureTests/`
+- UI tests live in `AudioSwiftProbeUITests/`
+- The workspace test plan is `AudioSwiftProbe/AudioSwiftProbe.xctestplan`
+
 ## Contact
 
 - To get in touch, email me at `sukesshvelusamy@gmail.com`
